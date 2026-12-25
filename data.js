@@ -51,7 +51,6 @@ const SITE = {
   ],
 
   platforms: [
-    { label: "公众号",  value: "攻藤新一AIart", brand: "wechat",      href: "https://mp.weixin.qq.com/s/y6W0nSlFKScAZ85rDBqRzg" },
     { label: "B站 1号", value: "攻藤新一wallpaper", brand: "bilibili", note: "动态壁纸", href: "https://b23.tv/UzzpZhb" },
     { label: "B站 2号", value: "攻藤新一AIart",     brand: "bilibili", note: "竖屏壁纸", href: "https://b23.tv/TtXAW24" },
     { label: "抖音",    value: "抖音主页",      brand: "douyin",      href: "https://v.douyin.com/SZf9FDnbriw/" },
@@ -66,7 +65,7 @@ const SITE = {
   membership: [
     { label: "竖屏壁纸会员群（Q群夸克网盘）", count: "目前 2400+ 张图", value: "24.9¥", brand: "gold", cta: "联系上方QQ/微信加入会员" },
     { label: "横屏壁纸会员群（Q群夸克网盘）", count: "目前 800+ 张图",  value: "16.9¥", brand: "gold", cta: "联系上方QQ/微信加入会员" },
-    { label: "动态壁纸会员群（Q群夸克网盘）", count: "目前 46+ 个视频",  value: "16.9¥", brand: "gold", cta: "联系上方QQ/微信加入会员" }
+    { label: "动态壁纸会员群（Q群夸克网盘）", count: "目前 60+ 个视频",  value: "16.9¥", brand: "gold", cta: "联系上方QQ/微信加入会员" }
   ],
 
   /* 会员说明：显示在会员卡片正下方，每一项是一段。
